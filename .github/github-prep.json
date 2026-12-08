@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "repoType": "plugin",
-  "mode": "baseline",
-  "baselineCommit": null,
-  "reviewedHead": "13dfd626ff42baf021f560f7566b26574c20d7b8",
+  "mode": "update",
+  "baselineCommit": "13dfd626ff42baf021f560f7566b26574c20d7b8",
+  "reviewedHead": "cfb00eb386cca2ed59d1cd49a821142189e713b5",
   "references": [
     {
       "repo": "ayghri/i-have-adhd",
@@ -80,9 +80,9 @@
     ],
     "install": {
       "command": "claude plugin marketplace add grow1023/adhd-flow && claude plugin install adhd-flow@adhd-flow",
-      "status": "unverified",
-      "evidence": "",
-      "reason": "The repository is not published yet. The install is checked after the first push."
+      "status": "verified",
+      "evidence": "Both commands exited 0 on 2026-12-08. The installed skills folder matched the repository. A headless /adhd-flow call loaded 1 skill from the plugin.",
+      "reason": ""
     },
     "test": {
       "command": "bash gates/verify_adhd-flow.sh .",
@@ -95,9 +95,9 @@
     "workflows": [
       ".github/workflows/codeql.yml"
     ],
-    "remote": "unverified",
-    "runUrl": "",
-    "runSha": ""
+    "remote": "success",
+    "runUrl": "https://github.com/grow1023/adhd-flow/actions/runs/48028412662",
+    "runSha": "09bc2e4f842a0a0d41344fcdc07e9d72fa35ff55"
   },
   "license": {
     "status": "present",
@@ -109,15 +109,21 @@
   "privacy": {
     "gaps": []
   },
-  "diffReview": null,
+  "diffReview": {
+    "since": "13dfd626ff42baf021f560f7566b26574c20d7b8",
+    "files": [
+      "README.ko.md",
+      "README.md"
+    ],
+    "summary": "README.md and README.ko.md now show the short /adhd-flow command first and keep the full /adhd-flow:adhd-flow form. No rule, gate or image changed."
+  },
   "readiness": {
     "verified": [
-      "reproducibility.test"
-    ],
-    "unverified": [
+      "reproducibility.test",
       "reproducibility.install",
       "ci"
     ],
+    "unverified": [],
     "blocked": []
   }
 }
