@@ -14,7 +14,7 @@ ROOT = Path(__file__).resolve().parent
 FENCE = re.compile(r"```mermaid[ \t]*\n(.*?)```", re.S)
 CODE = re.compile(r"```.*?```", re.S)
 FORBIDDEN = re.compile(r"^\s*(style|classDef|class|linkStyle|subgraph)\b", re.M)
-TIME = re.compile(r"\d+(?:\s*[~\-–]\s*\d+)?\s*(?:분|시간|작업일|minutes?|hours?)\b")
+TIME = re.compile(r"\d+(?:\s*[~\-–]\s*\d+)?\s*(?:분|시간|작업일|(?:minutes?|hours?)\b)")
 LABEL = re.compile(r"추정|예상|측정|기록|estimat|measured|guess", re.I)
 NOW = re.compile(r"지금|\bnow\b", re.I)
 NEXT = re.compile(r"^\s*(?:\*\*)?(?:다음|Next)(?: 할 일)?(?:\*\*)?\s*[:：]", re.M)
@@ -103,7 +103,11 @@ def selftest():
     assert check_case(neg, "102") == []
     assert check_case(neg, good) != []
     assert any("invented" in e for e in check_case(neg, "102\n\nNext: check it with a calculator."))
-    print("selftest PASS: 8 checks")
+    ko = {"id": "k", "chart": "any", "now": False, "next": False}
+    assert any("label" in e for e in check_case(ko, "백필은 10분이 걸립니다."))
+    assert any("label" in e for e in check_case(ko, "5~10분쯤 걸립니다."))
+    assert check_case(ko, "5~10분쯤 걸릴 것으로 추정합니다.") == []
+    print("selftest PASS: 11 checks")
 
 
 def main():

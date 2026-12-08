@@ -28,3 +28,5 @@ Thumbs.db
 *.log
 .idea/
 .vscode/
+# harness image prompts (this repo renders diagrams instead)
+assets/prompts/
