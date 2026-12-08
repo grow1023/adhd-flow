@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "repoType": "plugin",
   "mode": "update",
-  "baselineCommit": "cfb00eb386cca2ed59d1cd49a821142189e713b5",
-  "reviewedHead": "126a95cbae0ade37e2682ddab0dd8de49f07ab1e",
+  "baselineCommit": "126a95cbae0ade37e2682ddab0dd8de49f07ab1e",
+  "reviewedHead": "86365165f72475745fb813f14c618ad203f1649a",
   "references": [
     {
       "repo": "ayghri/i-have-adhd",
@@ -110,18 +110,11 @@
     "gaps": []
   },
   "diffReview": {
-    "since": "cfb00eb386cca2ed59d1cd49a821142189e713b5",
+    "since": "126a95cbae0ade37e2682ddab0dd8de49f07ab1e",
     "files": [
-      ".gitignore",
-      "FAILURE_LOG.md",
-      "assets/prompts/arch.txt",
-      "assets/prompts/gallery.txt",
-      "assets/prompts/hero.txt",
-      "assets/prompts/og.txt",
-      "evals/RESULTS.md",
-      "evals/check.py"
+      ".github/workflows/codeql.yml"
     ],
-    "summary": "evals/check.py now matches Korean time numbers such as \"10분이\". RESULTS.md and FAILURE_LOG.md record the fix, the diagram parse check and one run through the installed plugin. The unused harness image prompts are removed. SKILL.md, gates and images did not change."
+    "summary": "CodeQL workflow: init and analyze move together from v3 to the pinned v4.39.5 commit (915412ff), as in Dependabot PRs #1 and #3. Nothing else changed."
   },
   "readiness": {
     "verified": [
