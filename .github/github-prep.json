@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "repoType": "plugin",
   "mode": "update",
-  "baselineCommit": "86365165f72475745fb813f14c618ad203f1649a",
-  "reviewedHead": "a359a8f66a53fe365837a0ff45b3842be81d9e18",
+  "baselineCommit": "a359a8f66a53fe365837a0ff45b3842be81d9e18",
+  "reviewedHead": "d9a97125b78ab59afa5487f9296e265892d35d0d",
   "references": [
     {
       "repo": "ayghri/i-have-adhd",
@@ -110,11 +110,9 @@
     "gaps": []
   },
   "diffReview": {
-    "since": "86365165f72475745fb813f14c618ad203f1649a",
-    "files": [
-      ".github/workflows/codeql.yml"
-    ],
-    "summary": "CodeQL workflow: actions/checkout moves from v4 (11d5960a) to the pinned v7.0.1 commit (3d3c42e5), merged from Dependabot PR #2 after its CodeQL run passed. The SHA matches the v7.0.1 tag of actions/checkout. Nothing else changed."
+    "since": "a359a8f66a53fe365837a0ff45b3842be81d9e18",
+    "files": [],
+    "summary": "Only the harness manifest (.github/github-harness.json) changed. It now records the public visibility, the real description and topics, and the completed publish state instead of the placeholder values. No skill, eval, README or workflow file changed."
   },
   "readiness": {
     "verified": [
