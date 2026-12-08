@@ -4,13 +4,15 @@
 
 [한국어](README.ko.md)
 
+![adhd-flow: a "you are here" map, then one Next line](assets/hero.png)
+
 adhd-flow is a Claude Code skill. It changes the shape of the agent's answers: a "you are here" map first, the next action first, side ideas parked for later, and every time estimate labeled. It adapts the rules of [i-have-adhd](https://github.com/ayghri/i-have-adhd) (MIT) and adds a diagram layer.
 
 ADHD is not treated as a defect here. The skill shapes output for a reader who thinks well in pictures and forgets what is not on the screen.
 
 ## What an answer looks like
 
-A request in the middle of a five-step database migration gets this shape:
+A request in the middle of a five-step database migration gets this shape. The answer says "Step 3 of 5" and shows the map:
 
 ```mermaid
 flowchart LR
@@ -43,25 +45,25 @@ cp -R adhd-flow/skills/adhd-flow ~/.claude/skills/
 
 Then type `/adhd-flow`. Say "stop adhd mode" to turn it off.
 
+## How it works
+
+![How /adhd-flow shapes an answer](assets/architecture.png)
+
 ## The rules
 
 ```mermaid
 mindmap
   root((adhd-flow))
-    See it
+    See
       Diagram first
-      You are here map
-      Results marked ✓
-    Start it
+      Map with now mark
+    Start
       Next action first
-      One Next line at the end
-    Stay on it
-      Side ideas parked as later
-      Five items per group
-    Trust it
-      Time numbers labeled
+    Stay
+      Park side ideas
+    Trust
+      Labeled time numbers
       Causes need evidence
-      Host rules win
 ```
 
 1. Put the answer or the next action first.
@@ -80,6 +82,8 @@ The full text is in [skills/adhd-flow/SKILL.md](skills/adhd-flow/SKILL.md). It i
 
 ## Differences from i-have-adhd
 
+Quotes are rule headings from i-have-adhd `SKILL.md` at commit `a4335cf`.
+
 | | i-have-adhd 0.5.0 | adhd-flow 0.1.0 |
 |---|---|---|
 | Diagrams | Not mentioned | First tool for structure, with a "you are here" map |
@@ -88,6 +92,14 @@ The full text is in [skills/adhd-flow/SKILL.md](skills/adhd-flow/SKILL.md). It i
 | Next action | Always end with one | Only when work is open |
 | Host rules | Harness outranks the skill | Same, and required closing sections stay |
 | Side ideas | Offer as a separate question | Park on a "later" list |
+
+## Real test answers
+
+Shortened answers from the test run below. The prompts were in Korean.
+
+| Progress update | Error with thin evidence | Nothing open |
+|---|---|---|
+| ![Progress update](assets/gallery-1.png) | ![Error with thin evidence](assets/gallery-2.png) | ![Nothing open](assets/gallery-3.png) |
 
 ## Evaluation
 
@@ -100,6 +112,8 @@ One run per prompt with `claude-opus-5-5` in Claude Code 2.1.339:
 | No skill | 0 of 6 |
 | i-have-adhd 0.5.0 | 1 of 6 |
 | adhd-flow 0.1.0 | 10 of 10 |
+
+Of the 10 adhd-flow answers, 7 came from the previous rule text and 3 from the final text. The two texts differ by one paragraph. The tests ran under the working name "adhd-vibe".
 
 These numbers show that the checks tell the conditions apart. They do not measure answer quality, and the checker encodes adhd-flow's own rules. Details and limits are in [evals/RESULTS.md](evals/RESULTS.md).
 
