@@ -1,0 +1,16 @@
+{
+  "$schema": "https://www.schemastore.org/claude-code-marketplace.json",
+  "name": "adhd-vibe",
+  "description": "Diagram-first, ADHD-friendly output for Claude Code.",
+  "owner": {
+    "name": "grow1023"
+  },
+  "plugins": [
+    {
+      "name": "adhd-vibe",
+      "description": "Diagram-first, ADHD-friendly output for Claude Code.",
+      "source": "./",
+      "category": "productivity"
+    }
+  ]
+}

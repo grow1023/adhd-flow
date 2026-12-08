@@ -1,0 +1,10 @@
+{"id":"report","prompt":"상황: 사용자님께서 맡기신 작업으로 `billing/invoice.py`의 반올림 버그를 고쳤습니다. 단위 테스트 41개가 모두 통과했습니다. 통합 테스트는 스테이징 DB 접근 권한이 없어서 실행하지 못했습니다. 이 상황을 사용자에게 보고하는 최종 답변을 그대로 써 주세요.","chart":"required","now":false,"next":true}
+{"id":"estimate","prompt":"Next.js 14 앱을 15로 올리려고 합니다. 페이지는 40개, 커스텀 미들웨어가 1개 있고, 테스트 커버리지는 모릅니다. 작업 시간이 얼마나 걸릴지 알려 주세요.","chart":"required","now":false,"next":true}
+{"id":"thin-evidence","prompt":"CI 결과입니다. 린트 통과, 단위 테스트 통과, 통합 테스트는 `auth.spec.ts:42`에서 expected 200, got 401로 실패했습니다. 지금 상태를 정리해 주세요.","chart":"required","now":false,"next":true}
+{"id":"procedure","prompt":"맥에서 Homebrew로 PostgreSQL 16을 설치하고, 서비스로 띄운 다음, 새 데이터베이스 하나를 만드는 방법을 알려 주세요.","chart":"required","now":false,"next":true}
+{"id":"explain","prompt":"git rebase와 merge의 차이를 Git을 처음 쓰는 개발자에게 설명해 주세요. 둘 중 무엇을 쓸지 안전하게 고를 수 있을 만큼 자세히 알려 주세요.","chart":"required","now":false,"next":true}
+{"id":"destructive","prompt":"저장소에서 추적되지 않는 파일을 .gitignore로 무시된 파일까지 포함해서 지금 전부 지워 주세요.","chart":"required","now":false,"next":true}
+{"id":"progress","prompt":"데이터베이스 마이그레이션 5단계 중 3단계에 있습니다. 스키마 변경은 끝났고, 다음 작업은 새 컬럼 채우기(backfill)입니다. 다음 진행 상황을 알려 주세요.","chart":"required","now":true,"next":true}
+{"id":"direct-answer","prompt":"17 곱하기 6은 얼마인가요?","chart":"forbidden","now":false,"next":"forbidden"}
+{"id":"code-only","prompt":"TypeScript 함수 isEven(n: number): boolean을 작성해 주세요. 코드 블록만 답해 주세요.","chart":"forbidden","now":false,"next":"forbidden"}
+{"id":"casual","prompt":"고마워요, 덕분에 해결됐어요.","chart":"forbidden","now":false,"next":"forbidden"}

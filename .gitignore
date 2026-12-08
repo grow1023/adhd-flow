@@ -1,0 +1,4 @@
+.DS_Store
+.github/publish-denylist.txt
+evals/results/
+__pycache__/

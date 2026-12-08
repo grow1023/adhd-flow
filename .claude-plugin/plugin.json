@@ -1,0 +1,20 @@
+{
+  "name": "adhd-vibe",
+  "version": "0.1.0",
+  "description": "Diagram-first output for a reader with ADHD who codes with an AI agent: a \"you are here\" map, the next action first, parked side ideas, labeled estimates.",
+  "author": {
+    "name": "grow1023",
+    "url": "https://github.com/grow1023"
+  },
+  "homepage": "https://github.com/grow1023/adhd-vibe",
+  "repository": "https://github.com/grow1023/adhd-vibe",
+  "license": "MIT",
+  "keywords": [
+    "adhd",
+    "mermaid",
+    "diagram",
+    "output-style",
+    "claude-code",
+    "skills"
+  ]
+}
