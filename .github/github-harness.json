@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "profile": "public-full",
+  "intent": {
+    "visibility": "private",
+    "images": "required",
+    "languages": [
+      "en",
+      "ko"
+    ],
+    "release": "not_requested",
+    "description": "adhd-vibe — a project.",
+    "homepage": "",
+    "topics": [
+      "open-source"
+    ]
+  },
+  "approvals": {
+    "images": false,
+    "publish": false,
+    "release": false
+  },
+  "local": {
+    "artifacts": "pending",
+    "version": "pending"
+  },
+  "remote": {
+    "push": "pending",
+    "metadata": "pending",
+    "tag": "not_requested",
+    "release": "not_requested",
+    "verification": "pending"
+  },
+  "result": "incomplete"
+}

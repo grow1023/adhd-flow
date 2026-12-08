@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "adhd-vibe"
+abstract: "Diagram-first, ADHD-friendly output skill for Claude Code."
+authors:
+  - name: "grow1023"
+license: MIT
+version: "0.1.0"
+date-released: "2026-12-08"
+url: "https://github.com/grow1023/adhd-vibe"
