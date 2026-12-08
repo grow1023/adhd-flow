@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "repoType": "plugin",
   "mode": "update",
-  "baselineCommit": "126a95cbae0ade37e2682ddab0dd8de49f07ab1e",
-  "reviewedHead": "86365165f72475745fb813f14c618ad203f1649a",
+  "baselineCommit": "86365165f72475745fb813f14c618ad203f1649a",
+  "reviewedHead": "a359a8f66a53fe365837a0ff45b3842be81d9e18",
   "references": [
     {
       "repo": "ayghri/i-have-adhd",
@@ -110,11 +110,11 @@
     "gaps": []
   },
   "diffReview": {
-    "since": "126a95cbae0ade37e2682ddab0dd8de49f07ab1e",
+    "since": "86365165f72475745fb813f14c618ad203f1649a",
     "files": [
       ".github/workflows/codeql.yml"
     ],
-    "summary": "CodeQL workflow: init and analyze move together from v3 to the pinned v4.39.5 commit (915412ff), as in Dependabot PRs #1 and #3. Nothing else changed."
+    "summary": "CodeQL workflow: actions/checkout moves from v4 (11d5960a) to the pinned v7.0.1 commit (3d3c42e5), merged from Dependabot PR #2 after its CodeQL run passed. The SHA matches the v7.0.1 tag of actions/checkout. Nothing else changed."
   },
   "readiness": {
     "verified": [
