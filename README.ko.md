@@ -34,7 +34,7 @@ claude plugin marketplace add grow1023/adhd-flow
 claude plugin install adhd-flow@adhd-flow
 ```
 
-설치한 뒤 세션에서 `/adhd-flow:adhd-flow`를 입력합니다.
+설치한 뒤 세션에서 `/adhd-flow`를 입력합니다. 전체 이름인 `/adhd-flow:adhd-flow`도 동작합니다.
 
 스킬 폴더를 직접 복사해도 됩니다.
 

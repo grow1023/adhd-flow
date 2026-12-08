@@ -34,7 +34,7 @@ claude plugin marketplace add grow1023/adhd-flow
 claude plugin install adhd-flow@adhd-flow
 ```
 
-Then type `/adhd-flow:adhd-flow` in a session.
+Then type `/adhd-flow` in a session. The full form `/adhd-flow:adhd-flow` also works.
 
 Or copy the skill folder by hand:
 
