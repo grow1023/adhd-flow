@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "repoType": "plugin",
   "mode": "update",
-  "baselineCommit": "a359a8f66a53fe365837a0ff45b3842be81d9e18",
-  "reviewedHead": "d9a97125b78ab59afa5487f9296e265892d35d0d",
+  "baselineCommit": "d9a97125b78ab59afa5487f9296e265892d35d0d",
+  "reviewedHead": "6806057617db5ea4beec8e2f71ac6b2769961b51",
   "references": [
     {
       "repo": "ayghri/i-have-adhd",
@@ -110,9 +110,23 @@
     "gaps": []
   },
   "diffReview": {
-    "since": "a359a8f66a53fe365837a0ff45b3842be81d9e18",
-    "files": [],
-    "summary": "Only the harness manifest (.github/github-harness.json) changed. It now records the public visibility, the real description and topics, and the completed publish state instead of the placeholder values. No skill, eval, README or workflow file changed."
+    "since": "d9a97125b78ab59afa5487f9296e265892d35d0d",
+    "files": [
+      ".claude-plugin/plugin.json",
+      "CHANGELOG.md",
+      "CITATION.cff",
+      "README.ko.md",
+      "README.md",
+      "REQUIREMENTS.md",
+      "VERSION",
+      "gates/expected_counts.tsv",
+      "gates/now_card_gate.sh",
+      "gates/skill_gate.sh",
+      "hooks/hooks.json",
+      "hooks/now-card.sh",
+      "skills/adhd-flow/SKILL.md"
+    ],
+    "summary": "Version 0.2.0 adds the status card. SKILL.md gets a Status card section: in multi-step work the model writes .adhd/NOW.md (six lines or fewer, 1,200 bytes or fewer, no secrets or absolute paths) and creates .adhd/.gitignore with *. hooks/hooks.json runs hooks/now-card.sh at SessionStart. The hook prints the card only when it has a Next line, caps output at 1,500 bytes, finds the card at the git top folder, and uses the session folder when that top folder is the home folder. gates/now_card_gate.sh (R11) tests the missing, open, finished, oversized, subfolder and home cases. READMEs describe the card and its limits. VERSION, plugin.json, CITATION.cff and CHANGELOG move to 0.2.0."
   },
   "readiness": {
     "verified": [
