@@ -3,20 +3,91 @@
   "repoType": "plugin",
   "mode": "baseline",
   "baselineCommit": null,
-  "reviewedHead": null,
-  "references": [],
+  "reviewedHead": "13dfd626ff42baf021f560f7566b26574c20d7b8",
+  "references": [
+    {
+      "repo": "ayghri/i-have-adhd",
+      "commit": "a4335cffce3664fbbd2731f6f7f376972641a3d8",
+      "inspected": [
+        "skills/i-have-adhd/SKILL.md",
+        "hooks/hooks.json",
+        "hooks/always-on.mjs",
+        "hooks/always-on.sh",
+        ".claude-plugin/plugin.json",
+        ".claude-plugin/marketplace.json",
+        "plugin.json",
+        "README.md",
+        "LICENSE",
+        "evals/README.md",
+        "evals/rubric.md",
+        "evals/cases.jsonl",
+        "evals/RESULTS.md",
+        "evals/runners.example.json",
+        "scripts/run_evals.py"
+      ],
+      "adopted": [
+        "The ten output rules are the base of SKILL.md, with the MIT notice kept in LICENSE.",
+        "Plugin layout with .claude-plugin/plugin.json and marketplace.json that points at source ./.",
+        "disable-model-invocation: true, so the skill runs only when the user asks for it.",
+        "Evaluation cases with explicit criteria, and the idea to compare against a run without the skill."
+      ],
+      "rejected": [
+        "Rule 6 (specific time estimates): local tests produced time numbers with no basis, so adhd-flow requires a measurement or an estimate label.",
+        "Rule 8 (state cause and fix): upstream RESULTS.md reports a regression from asserted causes, so adhd-flow names a cause only with evidence.",
+        "The always-on SessionStart hook: an on-request skill does not need it.",
+        "An LLM judge: shape rules are checked with deterministic regular expressions in evals/check.py."
+      ]
+    },
+    {
+      "repo": "bigryanpark/add-flareup",
+      "commit": "93a11fdf238edb0b1d6d695fbdf84247762e86bd",
+      "inspected": [
+        "skills/add-flareup/SKILL.md",
+        ".claude-plugin/plugin.json",
+        ".claude-plugin/marketplace.json",
+        "README.md"
+      ],
+      "adopted": [
+        "No diagnosis and no commentary on the reader: the skill shapes output and does not call a trait a problem.",
+        "Park tangents in one line and hand the list back when the task ends.",
+        "Be honest about time: no clock claims without a tool that measures time."
+      ],
+      "rejected": [
+        "The multiple-choice stuck-moment coaching flow: it solves a different problem (starting a task), not the shape of answers.",
+        "A fixed six-line reply cap: it conflicts with full explanations and with diagrams."
+      ]
+    },
+    {
+      "repo": "Leonw98/adhd-claude-skill",
+      "commit": "28084e8fb7961f8d98989c6ec0f00df673805e4a",
+      "inspected": [
+        "skill/SKILL.md",
+        "README.md"
+      ],
+      "adopted": [
+        "A parked-ideas list, kept inside the answer as a \"later\" list."
+      ],
+      "rejected": [
+        "Persistent workstream data under the home folder and curl-pipe install scripts: more moving parts than an output skill needs."
+      ]
+    }
+  ],
   "reproducibility": {
-    "prerequisites": [],
+    "prerequisites": [
+      "Claude Code with plugin support",
+      "python3 for evals/check.py and the gates",
+      "git"
+    ],
     "install": {
-      "command": "",
-      "status": "unknown",
+      "command": "claude plugin marketplace add grow1023/adhd-flow && claude plugin install adhd-flow@adhd-flow",
+      "status": "unverified",
       "evidence": "",
-      "reason": ""
+      "reason": "The repository is not published yet. The install is checked after the first push."
     },
     "test": {
-      "command": "",
-      "status": "unknown",
-      "evidence": "",
+      "command": "bash gates/verify_adhd-flow.sh .",
+      "status": "verified",
+      "evidence": "exit 0, output line \"VERIFY PASS\" at commit 13dfd62",
       "reason": ""
     }
   },
@@ -31,15 +102,22 @@
   "license": {
     "status": "present",
     "file": "LICENSE",
-    "attribution": []
+    "attribution": [
+      "Rules adapted from ayghri/i-have-adhd (MIT). The upstream copyright notice is kept in LICENSE and credited in SKILL.md and both READMEs."
+    ]
   },
   "privacy": {
     "gaps": []
   },
   "diffReview": null,
   "readiness": {
-    "verified": [],
-    "unverified": [],
+    "verified": [
+      "reproducibility.test"
+    ],
+    "unverified": [
+      "reproducibility.install",
+      "ci"
+    ],
     "blocked": []
   }
 }
