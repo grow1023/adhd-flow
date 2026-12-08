@@ -9,5 +9,5 @@ L="$ROOT/LICENSE"
 grep -q '^MIT License' "$L" || fail "LICENSE is not MIT" "keep the MIT License text"
 grep -q 'Copyright (c) 2026 Ayoub Ghriss' "$L" || fail "upstream copyright notice missing" "keep the line 'Copyright (c) 2026 Ayoub Ghriss'"
 grep -q 'Copyright (c) 2026 grow1023' "$L" || fail "project copyright line missing" "add 'Copyright (c) 2026 grow1023'"
-grep -q 'Ayoub Ghriss' "$ROOT/skills/adhd-vibe/SKILL.md" || fail "SKILL.md does not credit upstream" "keep the Credit section in SKILL.md"
+grep -q 'Ayoub Ghriss' "$ROOT/skills/adhd-flow/SKILL.md" || fail "SKILL.md does not credit upstream" "keep the Credit section in SKILL.md"
 exit $RC

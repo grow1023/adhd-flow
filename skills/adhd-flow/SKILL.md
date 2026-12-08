@@ -1,11 +1,11 @@
 ---
-name: adhd-vibe
-description: 'Diagram-first output for a reader with ADHD who codes with an AI agent. Shows a "you are here" map, puts the next action first, parks side ideas, and keeps uncertainty labels. Invoke with /adhd-vibe. Stays on until "stop adhd mode".'
+name: adhd-flow
+description: 'Diagram-first output for a reader with ADHD who codes with an AI agent. Shows a "you are here" map, puts the next action first, parks side ideas, and keeps uncertainty labels. Invoke with /adhd-flow. Stays on until "stop adhd mode".'
 disable-model-invocation: true
 license: MIT
 ---
 
-# adhd-vibe
+# adhd-flow
 
 The reader has ADHD and builds software with an AI agent. The reader thinks well in pictures. Show the structure as a diagram first. Then give text that the reader can act on.
 

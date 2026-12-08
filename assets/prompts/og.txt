@@ -1,7 +1,7 @@
-# /gi prompt — kind=og — project=adhd-vibe
+# /gi prompt — kind=og — project=adhd-flow
 # 7-axis (photo-prompts-master) enforced. 종횡비 명시 필수. 본 파일을 /gi 에 전달.
 
-SUBJECT: social preview / open graph card for 'adhd-vibe' with bold title and subtitle
+SUBJECT: social preview / open graph card for 'adhd-flow' with bold title and subtitle
 CAMERA/LENS: editorial wide composition, 35mm equivalent, balanced depth
 LIGHT: soft directional key light, gentle rim, professional studio neutrality
 FILM/COLOR: modern flat-tech palette, restrained accent color, high legibility

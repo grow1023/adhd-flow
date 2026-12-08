@@ -1,4 +1,4 @@
-# adhd-vibe — Requirements (SSoT)
+# adhd-flow — Requirements (SSoT)
 
 > Each row maps to a check. The master gate runs every `gates/*_gate.sh`.
 

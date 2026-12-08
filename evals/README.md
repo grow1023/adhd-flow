@@ -26,6 +26,6 @@ claude -p --model claude-opus-5-5 --tools "" --no-session-persistence --output-f
   --append-system-prompt-file skill-body.txt "<prompt>"
 ```
 
-`skill-body.txt` is `skills/adhd-vibe/SKILL.md` without its frontmatter. Each call is a paid model call.
+`skill-body.txt` is `skills/adhd-flow/SKILL.md` without its frontmatter. Each call is a paid model call.
 
 The checker uses regular expressions. It finds missing structure. It does not judge whether an answer is correct or helpful.

@@ -1,10 +1,10 @@
-# adhd-vibe
+# adhd-flow
 
 **AI 에이전트와 코딩하는 ADHD 개발자를 위한, 도식부터 보여 주는 답변 스킬입니다.**
 
 [English](README.md)
 
-adhd-vibe는 Claude Code 스킬입니다. 에이전트 답변의 모양을 바꿉니다. 맨 위에 "지금 위치" 지도를 두고, 다음 행동을 먼저 쓰고, 곁가지 아이디어는 "나중에"로 미루고, 시간 숫자에는 추정 여부를 표시합니다. [i-have-adhd](https://github.com/ayghri/i-have-adhd)(MIT)의 규칙을 바탕으로 도식 규칙을 더했습니다.
+adhd-flow는 Claude Code 스킬입니다. 에이전트 답변의 모양을 바꿉니다. 맨 위에 "지금 위치" 지도를 두고, 다음 행동을 먼저 쓰고, 곁가지 아이디어는 "나중에"로 미루고, 시간 숫자에는 추정 여부를 표시합니다. [i-have-adhd](https://github.com/ayghri/i-have-adhd)(MIT)의 규칙을 바탕으로 도식 규칙을 더했습니다.
 
 이 스킬은 ADHD를 고칠 결함으로 보지 않습니다. 그림으로 잘 생각하고, 화면에 없는 것은 잊기 쉬운 독자에게 맞춰 답변을 짤 뿐입니다.
 
@@ -28,26 +28,26 @@ flowchart LR
 Claude Code 플러그인으로 설치합니다.
 
 ```bash
-claude plugin marketplace add grow1023/adhd-vibe
-claude plugin install adhd-vibe@adhd-vibe
+claude plugin marketplace add grow1023/adhd-flow
+claude plugin install adhd-flow@adhd-flow
 ```
 
-설치한 뒤 세션에서 `/adhd-vibe:adhd-vibe`를 입력합니다.
+설치한 뒤 세션에서 `/adhd-flow:adhd-flow`를 입력합니다.
 
 스킬 폴더를 직접 복사해도 됩니다.
 
 ```bash
-git clone https://github.com/grow1023/adhd-vibe
-cp -R adhd-vibe/skills/adhd-vibe ~/.claude/skills/
+git clone https://github.com/grow1023/adhd-flow
+cp -R adhd-flow/skills/adhd-flow ~/.claude/skills/
 ```
 
-이 경우에는 `/adhd-vibe`를 입력합니다. 끄려면 "stop adhd mode"라고 말합니다.
+이 경우에는 `/adhd-flow`를 입력합니다. 끄려면 "stop adhd mode"라고 말합니다.
 
 ## 규칙
 
 ```mermaid
 mindmap
-  root((adhd-vibe))
+  root((adhd-flow))
     보이게
       도식 먼저
       지금 위치 지도
@@ -76,11 +76,11 @@ mindmap
 10. 서두, 요약 반복, 맺음 인사는 쓰지 않습니다.
 11. 남은 일이 있으면 "다음:" 한 줄로 끝냅니다. 남은 일이 없으면 지어내지 않습니다.
 
-전체 규칙은 [skills/adhd-vibe/SKILL.md](skills/adhd-vibe/SKILL.md)에 있습니다. 모델이 한 가지 뜻으로만 읽도록 ASD-STE100 방식의 쉬운 영어로 썼고, 답변은 사용자의 언어로 나옵니다.
+전체 규칙은 [skills/adhd-flow/SKILL.md](skills/adhd-flow/SKILL.md)에 있습니다. 모델이 한 가지 뜻으로만 읽도록 ASD-STE100 방식의 쉬운 영어로 썼고, 답변은 사용자의 언어로 나옵니다.
 
 ## i-have-adhd와 다른 점
 
-| | i-have-adhd 0.5.0 | adhd-vibe 0.1.0 |
+| | i-have-adhd 0.5.0 | adhd-flow 0.1.0 |
 |---|---|---|
 | 도식 | 언급 없음 | 구조를 보여 주는 첫 수단, "지금 위치" 지도 |
 | 시간 추정 | 구체적인 시간을 제시 | 측정값이거나 추정 표시가 있을 때만 |
@@ -99,9 +99,9 @@ Claude Code 2.1.339에서 `claude-opus-5-5`로 질문마다 한 번씩 실행했
 |---|---|
 | 스킬 없음 | 6개 중 0개 |
 | i-have-adhd 0.5.0 | 6개 중 1개 |
-| adhd-vibe 0.1.0 | 10개 중 10개 |
+| adhd-flow 0.1.0 | 10개 중 10개 |
 
-이 숫자는 검사기가 조건들을 구별한다는 것만 보여 줍니다. 답변의 품질을 잰 것이 아니고, 검사기는 adhd-vibe의 규칙을 기준으로 삼습니다. 자세한 조건과 한계는 [evals/RESULTS.md](evals/RESULTS.md)에 있습니다.
+이 숫자는 검사기가 조건들을 구별한다는 것만 보여 줍니다. 답변의 품질을 잰 것이 아니고, 검사기는 adhd-flow의 규칙을 기준으로 삼습니다. 자세한 조건과 한계는 [evals/RESULTS.md](evals/RESULTS.md)에 있습니다.
 
 ## 한계
 
@@ -113,7 +113,7 @@ Claude Code 2.1.339에서 `claude-opus-5-5`로 질문마다 한 번씩 실행했
 ## 개발
 
 ```bash
-bash gates/verify_adhd-vibe.sh .      # 구조 검사 전체, 종료 코드 0이면 통과
+bash gates/verify_adhd-flow.sh .      # 구조 검사 전체, 종료 코드 0이면 통과
 python3 evals/check.py --selftest     # 검사기 자체 시험
 python3 evals/check.py responses.jsonl
 ```

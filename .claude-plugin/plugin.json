@@ -1,13 +1,13 @@
 {
-  "name": "adhd-vibe",
+  "name": "adhd-flow",
   "version": "0.1.0",
   "description": "Diagram-first output for a reader with ADHD who codes with an AI agent: a \"you are here\" map, the next action first, parked side ideas, labeled estimates.",
   "author": {
     "name": "grow1023",
     "url": "https://github.com/grow1023"
   },
-  "homepage": "https://github.com/grow1023/adhd-vibe",
-  "repository": "https://github.com/grow1023/adhd-vibe",
+  "homepage": "https://github.com/grow1023/adhd-flow",
+  "repository": "https://github.com/grow1023/adhd-flow",
   "license": "MIT",
   "keywords": [
     "adhd",

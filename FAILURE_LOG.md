@@ -1,4 +1,4 @@
-# adhd-vibe — Failure Log
+# adhd-flow — Failure Log
 
 | date | id | symptom | root cause | fix | check added |
 |---|---|---|---|---|---|

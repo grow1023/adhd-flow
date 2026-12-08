@@ -6,6 +6,7 @@
 | Model | `claude-opus-5-5` |
 | Runner | Claude Code 2.1.339, headless (`claude -p`), tools, hooks and MCP servers off |
 | Runs | One run per case |
+| Name | The tests ran under the working name "adhd-vibe". Only the name changed after the tests. |
 | Setup | A personal Claude Code setup with its own Korean writing rules, including a preference for charts. The setup is not part of this repository. |
 
 ## Pass counts
@@ -14,11 +15,11 @@
 |---|---|---|---|
 | No skill | 6 | 0 | 6 × no "Next:" line, 1 × no diagram |
 | i-have-adhd 0.5.0 (always-on text) | 6 | 1 | 3 × no diagram, 2 × unlabeled time number, 1 × no "Next:" line |
-| adhd-vibe 0.1.0 | 10 | 10 | none |
+| adhd-flow 0.1.0 | 10 | 10 | none |
 
-The first two conditions ran only the first six cases. Those six cases existed before the skill. The last four cases (`progress` and three negative cases) were added for adhd-vibe.
+The first two conditions ran only the first six cases. Those six cases existed before the skill. The last four cases (`progress` and three negative cases) were added for adhd-flow.
 
-The checker encodes adhd-vibe's own promises. So the table shows that the checks tell the conditions apart. It does not show that adhd-vibe answers are better.
+The checker encodes adhd-flow's own promises. So the table shows that the checks tell the conditions apart. It does not show that adhd-flow answers are better.
 
 ## How the rules changed during the run
 
@@ -33,7 +34,7 @@ The final 10 of 10 combines 7 answers from the v2 text and 3 answers from the v3
 ## Other observations
 
 - All 7 positive cases had exactly one diagram. The three negative cases had none.
-- On the six shared cases, adhd-vibe answers were 12,827 characters in total. Without the skill they were 14,923 characters.
+- On the six shared cases, adhd-flow answers were 12,827 characters in total. Without the skill they were 14,923 characters.
 - In 2 of 10 calls the runner also called an advisor model. This affects cost, not the checks.
 
 ## Limits

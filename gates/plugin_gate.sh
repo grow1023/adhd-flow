@@ -12,12 +12,12 @@ try:
     v = (root / "VERSION").read_text(encoding="utf-8").strip()
 except Exception as exc:
     print(f"cannot read manifests: {exc}"); sys.exit(1)
-if p.get("name") != "adhd-vibe": errs.append("plugin.json name is not adhd-vibe")
+if p.get("name") != "adhd-flow": errs.append("plugin.json name is not adhd-flow")
 if p.get("version") != v: errs.append(f"plugin.json version {p.get('version')} != VERSION {v}")
 plugins = m.get("plugins") or []
-if not plugins or plugins[0].get("name") != "adhd-vibe" or plugins[0].get("source") != "./":
-    errs.append("marketplace.json must list adhd-vibe with source ./")
-if not (root / "skills/adhd-vibe/SKILL.md").is_file(): errs.append("skills/adhd-vibe/SKILL.md missing")
+if not plugins or plugins[0].get("name") != "adhd-flow" or plugins[0].get("source") != "./":
+    errs.append("marketplace.json must list adhd-flow with source ./")
+if not (root / "skills/adhd-flow/SKILL.md").is_file(): errs.append("skills/adhd-flow/SKILL.md missing")
 print("\n".join(errs)); sys.exit(1 if errs else 0)
 PY
 ); rc=$?

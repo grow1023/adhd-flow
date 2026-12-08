@@ -1,4 +1,4 @@
-# adhd-vibe — Makefile (github harness 생성)
+# adhd-flow — Makefile (github harness 생성)
 .DEFAULT_GOAL := help
 GH := github
 

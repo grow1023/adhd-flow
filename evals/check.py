@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Check adhd-vibe responses against evals/cases.jsonl. Standard library only.
+"""Check adhd-flow responses against evals/cases.jsonl. Standard library only.
 
 Input: a JSONL file with one object per line: {"case_id": "...", "response": "..."}.
 Exit 0 when every check passes, exit 1 when a check fails, exit 2 on bad input.

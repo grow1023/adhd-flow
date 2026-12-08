@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# qa-canon MASTER gate (template -> verify_<name>.sh). adhd-vibe
+# qa-canon MASTER gate (template -> verify_<name>.sh). adhd-flow
 # OR-aggregate, fail-closed, macOS bash 3.2 safe. Exit 0 PASS / 1 FAIL.
 # Loop contract: emits machine-readable FAIL[<gate>]: <reason> lines so an agent
 # can diagnose -> fix -> re-run until exit 0 (this script is the JUDGE, not the fixer).
@@ -16,7 +16,7 @@ fail() { RC=1; FAILED="$FAILED $1"; log "FAIL[$1]: $2"; [ -n "${3:-}" ] && log "
 
 # --- structure: loop-engineering requires SSoT + memory + readme ---
 for f in REQUIREMENTS.md FAILURE_LOG.md README.md; do
-  [ -f "$ROOT/$f" ] || fail structure "missing $f" "bash \"\$HOME/.claude/qa-canon/scaffold-qa.sh\" \"$ROOT\" adhd-vibe   (REQUIREMENTS·FAILURE_LOG·README 중 없는 것만 만든다)"
+  [ -f "$ROOT/$f" ] || fail structure "missing $f" "bash \"\$HOME/.claude/qa-canon/scaffold-qa.sh\" \"$ROOT\" adhd-flow   (REQUIREMENTS·FAILURE_LOG·README 중 없는 것만 만든다)"
 done
 
 # --- run every *_gate.sh in gates/ (each HARD). fail-closed even on crash. ---
