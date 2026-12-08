@@ -2,26 +2,31 @@
   "schemaVersion": 1,
   "profile": "public-full",
   "intent": {
-    "visibility": "private",
+    "visibility": "public",
     "images": "required",
     "languages": [
       "en",
       "ko"
     ],
     "release": "not_requested",
-    "description": "adhd-flow — a project.",
+    "description": "Diagram-first, ADHD-friendly answers for Claude Code: a \"you are here\" map, the next action first, parked side ideas, labeled estimates.",
     "homepage": "",
     "topics": [
-      "open-source"
+      "adhd",
+      "claude-code",
+      "claude-skill",
+      "diagram",
+      "mermaid",
+      "productivity"
     ]
   },
   "approvals": {
-    "images": false,
-    "publish": false,
+    "images": true,
+    "publish": true,
     "release": false
   },
   "local": {
-    "artifacts": "pending",
+    "artifacts": "complete",
     "version": "pending"
   },
   "remote": {
@@ -29,7 +34,7 @@
     "metadata": "pending",
     "tag": "not_requested",
     "release": "not_requested",
-    "verification": "pending"
+    "verification": "complete"
   },
-  "result": "incomplete"
+  "result": "complete"
 }
