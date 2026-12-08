@@ -10,7 +10,7 @@ grep -q '^name: adhd-flow$' "$F" || fail "frontmatter name is not adhd-flow" "se
 grep -q '^description: ' "$F" || fail "no description" "add a 'description:' line to the frontmatter"
 grep -q '^disable-model-invocation: true$' "$F" || fail "model invocation is not disabled" "add 'disable-model-invocation: true'"
 grep -q 'stop adhd mode' "$F" || fail "no off switch" "add the 'stop adhd mode' sentence to Persistence"
-for h in '## Persistence' '### 2. Show a diagram' '### 4. Show "you are here"' '### 6. Park side ideas' '### 7. Label every time estimate' '### 8. Report errors with evidence' '### 11. End open work' '## Host rules win' '## Fallback when Mermaid does not render' '## Credit'; do
+for h in '## Persistence' '### 2. Show a diagram' '### 4. Show "you are here"' '### 6. Park side ideas' '### 7. Label every time estimate' '### 8. Report errors with evidence' '### 11. End open work' '## Status card' '## Host rules win' '## Fallback when Mermaid does not render' '## Credit'; do
   grep -qF -- "$h" "$F" || fail "missing section: $h" "restore the section '$h' in SKILL.md"
 done
 exit $RC

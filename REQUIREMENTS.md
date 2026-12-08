@@ -14,3 +14,4 @@
 | R8 | Every requirement row maps to a real check | req_coverage_gate.sh |
 | R9 | No vertical stripe styles in any shipped page | no_vertical_stripe_gate.sh |
 | R10 | Real responses pass evals/check.py (paid model calls, so a person runs it and records RESULTS.md) | human |
+| R11 | The SessionStart hook shows `.adhd/NOW.md` from the project root, stays silent without a card or a Next line, and prints 1,500 bytes or fewer | now_card_gate.sh |

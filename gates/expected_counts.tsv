@@ -6,3 +6,5 @@
 1	evals/cases.jsonl
 1	evals/RESULTS.md
 1	.claude-plugin/plugin.json
+1	hooks/hooks.json
+1	hooks/now-card.sh

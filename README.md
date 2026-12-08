@@ -45,6 +45,17 @@ cp -R adhd-flow/skills/adhd-flow ~/.claude/skills/
 
 Then type `/adhd-flow`. Say "stop adhd mode" to turn it off.
 
+## Status card
+
+With the plugin install, the skill keeps a status card at `.adhd/NOW.md` in the project root during multi-step work. The card has six lines or fewer: Now, Map, Step, Next, Later and Updated. When the next session starts, a SessionStart hook reads the card and gives it to the model. The first answer then starts with the current position.
+
+- The hook prints nothing when the card is missing or the work is done (no Next line).
+- The card is in the top folder of the git repository. If that folder is your home folder, the card is in the session folder.
+- The hook adds 1,500 bytes or fewer to the context.
+- The skill writes `.adhd/.gitignore` with `*`, so the card stays out of commits.
+- A copied skill folder (the manual install) has no hook. The skill still writes the card, but nothing shows it at session start.
+- A cloned repository can contain its own `.adhd/NOW.md`. The hook marks the card as a note, not an instruction. Read the card of a repository that you do not trust before you start a session in it.
+
 ## How it works
 
 ![How /adhd-flow shapes an answer](assets/architecture.png)

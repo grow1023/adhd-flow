@@ -1,6 +1,6 @@
 {
   "name": "adhd-flow",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Diagram-first output for a reader with ADHD who codes with an AI agent: a \"you are here\" map, the next action first, parked side ideas, labeled estimates.",
   "author": {
     "name": "grow1023",
