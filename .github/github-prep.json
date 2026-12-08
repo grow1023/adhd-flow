@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "repoType": "plugin",
   "mode": "update",
-  "baselineCommit": "13dfd626ff42baf021f560f7566b26574c20d7b8",
-  "reviewedHead": "cfb00eb386cca2ed59d1cd49a821142189e713b5",
+  "baselineCommit": "cfb00eb386cca2ed59d1cd49a821142189e713b5",
+  "reviewedHead": "126a95cbae0ade37e2682ddab0dd8de49f07ab1e",
   "references": [
     {
       "repo": "ayghri/i-have-adhd",
@@ -96,8 +96,8 @@
       ".github/workflows/codeql.yml"
     ],
     "remote": "success",
-    "runUrl": "https://github.com/grow1023/adhd-flow/actions/runs/48028412662",
-    "runSha": "09bc2e4f842a0a0d41344fcdc07e9d72fa35ff55"
+    "runUrl": "https://github.com/grow1023/adhd-flow/actions/runs/48028884346",
+    "runSha": "80451115d959e27738d917e7450f0ceb7bb7b7b3"
   },
   "license": {
     "status": "present",
@@ -110,12 +110,18 @@
     "gaps": []
   },
   "diffReview": {
-    "since": "13dfd626ff42baf021f560f7566b26574c20d7b8",
+    "since": "cfb00eb386cca2ed59d1cd49a821142189e713b5",
     "files": [
-      "README.ko.md",
-      "README.md"
+      ".gitignore",
+      "FAILURE_LOG.md",
+      "assets/prompts/arch.txt",
+      "assets/prompts/gallery.txt",
+      "assets/prompts/hero.txt",
+      "assets/prompts/og.txt",
+      "evals/RESULTS.md",
+      "evals/check.py"
     ],
-    "summary": "README.md and README.ko.md now show the short /adhd-flow command first and keep the full /adhd-flow:adhd-flow form. No rule, gate or image changed."
+    "summary": "evals/check.py now matches Korean time numbers such as \"10분이\". RESULTS.md and FAILURE_LOG.md record the fix, the diagram parse check and one run through the installed plugin. The unused harness image prompts are removed. SKILL.md, gates and images did not change."
   },
   "readiness": {
     "verified": [
